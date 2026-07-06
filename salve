@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meus Projetos - Tinkercad</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+
+        body{
+            background:#f4f6f9;
+            color:#333;
+        }
+
+        header{
+            background:#0078D4;
+            color:white;
+            text-align:center;
+            padding:40px 20px;
+        }
+
+        header h1{
+            font-size:2.5rem;
+        }
+
+        header p{
+            margin-top:10px;
+            font-size:1.1rem;
+        }
+
+        .container{
+            max-width:1100px;
+            margin:40px auto;
+            padding:20px;
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:white;
+            border-radius:15px;
+            padding:25px;
+            box-shadow:0 10px 20px rgba(0,0,0,.08);
+            transition:.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-5px);
+            box-shadow:0 15px 30px rgba(0,0,0,.15);
+        }
+
+        .card h2{
+            color:#0078D4;
+            margin-bottom:15px;
+        }
+
+        .card p{
+            margin-bottom:20px;
+            line-height:1.5;
+        }
+
+        .btn{
+            display:inline-block;
+            text-decoration:none;
+            background:#0078D4;
+            color:white;
+            padding:12px 20px;
+            border-radius:8px;
+            transition:.3s;
+        }
+
+        .btn:hover{
+            background:#005ea6;
+        }
+
+        footer{
+            text-align:center;
+            padding:20px;
+            color:#777;
+            margin-top:30px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>🚀 Meus Projetos no Tinkercad</h1>
+    <p>Confira alguns dos projetos que desenvolvi.</p>
+</header>
+
+<section class="container">
+
+    <div class="card">
+        <h2>Projeto 1</h2>
+        <p>Descrição breve do projeto.</p>
+        <a class="btn" href="https://www.tinkercad.com/" target="_blank">
+            Ver Projeto
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>Projeto 2</h2>
+        <p>Descrição breve do projeto.</p>
+        <a class="btn" href="https://www.tinkercad.com/" target="_blank">
+            Ver Projeto
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>Projeto 3</h2>
+        <p>Descrição breve do projeto.</p>
+        <a class="btn" href="https://www.tinkercad.com/" target="_blank">
+            Ver Projeto
+        </a>
+    </div>
+
+    <div class="card">
+        <h2>Projeto 4</h2>
+        <p>Descrição breve do projeto.</p>
+        <a class="btn" href="https://www.tinkercad.com/" target="_blank">
+            Ver Projeto
+        </a>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 - Meu Portfólio Tinkercad
+</footer>
+
+</body>
+</html>
